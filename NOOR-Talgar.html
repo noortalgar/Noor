@@ -1,0 +1,2305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0907">
+
+  <title>NOOR Talgar — ресторан и кофейня в Талгаре</title>
+  <meta name="description" content="NOOR — ресторан, кофейня и доставка в Талгаре. Завтраки, блюда разных кухонь и уютная атмосфера. Ул. Лермонтова, 60.">
+  <meta name="keywords" content="NOOR Talgar, ресторан Талгар, кофейня Талгар, завтраки Талгар, доставка еды Талгар">
+  <meta property="og:title" content="NOOR Talgar — место, где наслаждаются моментами">
+  <meta property="og:description" content="Ресторан и кофейня для семейных встреч, завтраков и особенных событий.">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:url" content="https://noor-tалгар.example">
+  <meta property="og:image" content="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuOrgAttrsBackgrounds/9d8ab2839cb54cbb8e9e7fb540119508.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://kamigroup.fra1.cdn.digitaloceanspaces.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "NOOR",
+    "description": "Ресторан, кофейня и доставка в Талгаре.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Лермонтова, 60",
+      "addressLocality": "Талгар",
+      "addressCountry": "KZ"
+    },
+    "telephone": "+77007208818",
+    "servesCuisine": ["Казахская", "Европейская", "Итальянская", "Паназиатская"],
+    "sameAs": ["https://www.instagram.com/noor_talgar/"],
+    "openingHours": "Mo-Su 09:00-23:00",
+    "priceRange": "₸₸"
+  }
+  </script>
+
+  <style>
+    :root {
+      --black: #0b0907;
+      --black-soft: #13100d;
+      --brown: #211711;
+      --brown-light: #33241a;
+      --gold: #c9a460;
+      --gold-light: #e6cd96;
+      --cream: #f1eadf;
+      --cream-muted: #b9ad9e;
+      --white: #fffaf3;
+      --danger: #d76b5e;
+      --success: #819e74;
+      --border: rgba(201, 164, 96, .22);
+      --header-height: 88px;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Manrope", Arial, sans-serif;
+      --shadow: 0 24px 70px rgba(0, 0, 0, .36);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-color: var(--gold) var(--black);
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(119, 76, 42, .14), transparent 30rem),
+        var(--black);
+      color: var(--cream);
+      font-family: var(--sans);
+      line-height: 1.6;
+    }
+
+    body.locked {
+      overflow: hidden;
+    }
+
+    ::selection {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      color: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .section {
+      position: relative;
+      padding: 120px 0;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 42px;
+      height: 1px;
+      background: var(--gold);
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: .98;
+    }
+
+    h2 {
+      max-width: 760px;
+      margin-bottom: 24px;
+      font-size: clamp(48px, 7vw, 84px);
+      letter-spacing: -.04em;
+    }
+
+    .section-intro {
+      max-width: 640px;
+      margin-bottom: 52px;
+      color: var(--cream-muted);
+      font-size: 16px;
+    }
+
+    .btn {
+      min-height: 52px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 24px;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--black);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      transition: transform .25s ease, background .25s ease, color .25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: var(--gold-light);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--cream);
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    .btn-small {
+      min-height: 42px;
+      padding-inline: 18px;
+      font-size: 10px;
+    }
+
+    .icon-btn {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      background: rgba(18, 15, 12, .85);
+      cursor: pointer;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+
+    .icon-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+
+    .preloader {
+      position: fixed;
+      z-index: 2000;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: var(--black);
+      transition: opacity .7s ease, visibility .7s ease;
+    }
+
+    .preloader.hidden {
+      visibility: hidden;
+      opacity: 0;
+    }
+
+    .preloader-mark {
+      text-align: center;
+    }
+
+    .preloader-logo {
+      display: block;
+      margin-bottom: 18px;
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 72px;
+      letter-spacing: .22em;
+      animation: pulse 1.5s ease-in-out infinite alternate;
+    }
+
+    .preloader-line {
+      width: 180px;
+      height: 1px;
+      overflow: hidden;
+      background: rgba(201, 164, 96, .2);
+    }
+
+    .preloader-line::after {
+      width: 45%;
+      height: 100%;
+      display: block;
+      background: var(--gold);
+      content: "";
+      animation: loading 1.3s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      from { opacity: .45; }
+      to { opacity: 1; }
+    }
+
+    @keyframes loading {
+      from { transform: translateX(-110%); }
+      to { transform: translateX(330%); }
+    }
+
+    .header {
+      position: fixed;
+      z-index: 500;
+      inset: 0 0 auto;
+      height: var(--header-height);
+      border-bottom: 1px solid transparent;
+      transition: background .3s ease, height .3s ease, border-color .3s ease;
+    }
+
+    .header.scrolled {
+      height: 72px;
+      border-color: var(--border);
+      background: rgba(11, 9, 7, .88);
+      backdrop-filter: blur(20px);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: 31px;
+      font-weight: 600;
+      letter-spacing: .18em;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 31px;
+    }
+
+    .nav a {
+      position: relative;
+      color: rgba(255, 250, 243, .78);
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .nav a::after {
+      position: absolute;
+      right: 0;
+      bottom: -8px;
+      left: 0;
+      height: 1px;
+      background: var(--gold);
+      content: "";
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform .25s ease;
+    }
+
+    .nav a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cart-trigger {
+      position: relative;
+    }
+
+    .cart-count {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      min-width: 19px;
+      height: 19px;
+      display: grid;
+      place-items: center;
+      padding: 0 5px;
+      border-radius: 10px;
+      background: var(--gold);
+      color: var(--black);
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .mobile-toggle {
+      display: none;
+    }
+
+    .hero {
+      min-height: 100svh;
+      display: grid;
+      align-items: end;
+      position: relative;
+      overflow: hidden;
+      padding: 160px 0 90px;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(8, 6, 5, .93) 0%, rgba(8, 6, 5, .52) 50%, rgba(8, 6, 5, .16) 100%),
+        linear-gradient(0deg, var(--black) 0%, transparent 35%),
+        url("https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuOrgAttrsBackgrounds/9d8ab2839cb54cbb8e9e7fb540119508.png") center/cover;
+      transform: scale(1.05);
+      animation: heroZoom 12s ease-out forwards;
+    }
+
+    @keyframes heroZoom {
+      to { transform: scale(1); }
+    }
+
+    .hero-grain {
+      position: absolute;
+      inset: 0;
+      opacity: .05;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 840px;
+    }
+
+    .hero h1 {
+      margin-bottom: 26px;
+      font-size: clamp(70px, 12vw, 160px);
+      letter-spacing: -.065em;
+    }
+
+    .hero h1 em {
+      display: block;
+      color: var(--gold-light);
+      font-size: .38em;
+      font-weight: 400;
+      letter-spacing: .03em;
+    }
+
+    .hero-copy {
+      max-width: 600px;
+      margin-bottom: 36px;
+      color: rgba(241, 234, 223, .8);
+      font-size: clamp(16px, 2vw, 20px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-aside {
+      position: absolute;
+      z-index: 2;
+      right: 4vw;
+      bottom: 58px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--cream-muted);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      writing-mode: vertical-rl;
+    }
+
+    .hero-aside::after {
+      width: 1px;
+      height: 60px;
+      background: var(--gold);
+      content: "";
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: 8vw;
+    }
+
+    .about-card {
+      position: relative;
+      min-height: 600px;
+      overflow: hidden;
+      border-radius: 240px 240px 24px 24px;
+      background: var(--brown);
+      box-shadow: var(--shadow);
+    }
+
+    .about-card img {
+      height: 100%;
+      min-height: 600px;
+      object-fit: cover;
+      transition: transform .8s ease;
+    }
+
+    .about-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .about-stamp {
+      position: absolute;
+      right: 22px;
+      bottom: 22px;
+      width: 138px;
+      height: 138px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.32);
+      border-radius: 50%;
+      background: rgba(11,9,7,.6);
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 20px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+    }
+
+    .about-copy p {
+      color: var(--cream-muted);
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      margin-top: 42px;
+      border: 1px solid var(--border);
+      background: var(--border);
+    }
+
+    .fact {
+      min-height: 138px;
+      padding: 24px 18px;
+      background: var(--black-soft);
+    }
+
+    .fact strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 500;
+    }
+
+    .fact span {
+      color: var(--cream-muted);
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .menu-section {
+      background:
+        linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px),
+        var(--black-soft);
+      background-size: 60px 60px;
+    }
+
+    .menu-toolbar {
+      position: sticky;
+      z-index: 20;
+      top: 72px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      margin-bottom: 38px;
+      padding: 14px 0;
+      background: rgba(19, 16, 13, .92);
+      scrollbar-width: none;
+      backdrop-filter: blur(16px);
+    }
+
+    .menu-toolbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-btn {
+      min-width: max-content;
+      padding: 11px 18px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--cream-muted);
+      cursor: pointer;
+      font-size: 11px;
+      letter-spacing: .06em;
+      transition: all .2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      border-color: var(--gold);
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .menu-card {
+      min-height: 156px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      padding: 27px;
+      border: 1px solid var(--border);
+      background: rgba(11, 9, 7, .72);
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(201,164,96,.65);
+      background: rgba(33, 23, 17, .88);
+    }
+
+    .menu-card h3 {
+      margin-bottom: 9px;
+      font-size: 27px;
+      line-height: 1.08;
+    }
+
+    .menu-category {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--gold);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .menu-description {
+      max-width: 480px;
+      margin: 0;
+      color: var(--cream-muted);
+      font-size: 12px;
+      line-height: 1.55;
+    }
+
+    .menu-card-side {
+      min-width: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .menu-price {
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 25px;
+      white-space: nowrap;
+    }
+
+    .menu-footer {
+      margin-top: 34px;
+      color: var(--cream-muted);
+      font-size: 12px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr .8fr;
+      grid-template-rows: 270px 270px;
+      gap: 12px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border: 0;
+      background: var(--brown);
+      cursor: zoom-in;
+    }
+
+    .gallery-item:first-child {
+      grid-row: 1 / 3;
+    }
+
+    .gallery-item:nth-child(4) {
+      grid-column: 2 / 4;
+    }
+
+    .gallery-item img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .7s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+      filter: brightness(.75);
+    }
+
+    .gallery-label {
+      position: absolute;
+      inset: auto 20px 18px;
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: 24px;
+      text-align: left;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: .3s ease;
+    }
+
+    .gallery-item:hover .gallery-label {
+      opacity: 1;
+      transform: none;
+    }
+
+    .visit {
+      background:
+        linear-gradient(90deg, rgba(11,9,7,.96), rgba(11,9,7,.42)),
+        url("https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/421468d59ba948d98dde101adf7ca6d8.jpeg") center/cover;
+    }
+
+    .visit-card {
+      max-width: 590px;
+      padding: 54px;
+      border: 1px solid rgba(201,164,96,.35);
+      background: rgba(11, 9, 7, .82);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(16px);
+    }
+
+    .visit-list {
+      display: grid;
+      gap: 22px;
+      margin: 35px 0;
+    }
+
+    .visit-row {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 18px;
+      padding-bottom: 19px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .visit-row span {
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .visit-row strong {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .footer {
+      padding: 58px 0 30px;
+      border-top: 1px solid var(--border);
+      background: #080604;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 64px;
+      padding-bottom: 46px;
+    }
+
+    .footer-logo {
+      display: block;
+      margin-bottom: 12px;
+      font-family: var(--serif);
+      font-size: 48px;
+      letter-spacing: .15em;
+    }
+
+    .footer p,
+    .footer a {
+      color: var(--cream-muted);
+      font-size: 13px;
+    }
+
+    .footer h3 {
+      margin-bottom: 18px;
+      color: var(--gold-light);
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 10px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: #776d62;
+      font-size: 11px;
+    }
+
+    .overlay {
+      position: fixed;
+      z-index: 800;
+      inset: 0;
+      visibility: hidden;
+      background: rgba(0, 0, 0, .68);
+      opacity: 0;
+      backdrop-filter: blur(6px);
+      transition: .3s ease;
+    }
+
+    .overlay.open {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .drawer {
+      position: fixed;
+      z-index: 900;
+      top: 0;
+      right: 0;
+      width: min(470px, 100%);
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      border-left: 1px solid var(--border);
+      background: var(--black-soft);
+      box-shadow: var(--shadow);
+      transform: translateX(105%);
+      transition: transform .42s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .drawer.open {
+      transform: none;
+    }
+
+    .drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 25px 25px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-header h3 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 25px;
+    }
+
+    .empty-cart {
+      height: 100%;
+      min-height: 270px;
+      display: grid;
+      place-items: center;
+      color: var(--cream-muted);
+      text-align: center;
+    }
+
+    .empty-cart strong {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--cream);
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 500;
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 15px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cart-item h4 {
+      margin: 0 0 6px;
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 500;
+    }
+
+    .cart-item-price {
+      color: var(--gold-light);
+      font-size: 13px;
+    }
+
+    .quantity {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 12px;
+    }
+
+    .quantity button {
+      width: 29px;
+      height: 29px;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .quantity span {
+      min-width: 30px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .remove-item {
+      align-self: start;
+      border: 0;
+      background: transparent;
+      color: var(--cream-muted);
+      cursor: pointer;
+      font-size: 19px;
+    }
+
+    .drawer-footer {
+      padding: 22px 25px max(22px, env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border);
+      background: #0d0a08;
+    }
+
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+
+    .cart-total strong {
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 500;
+    }
+
+    .drawer-footer .btn {
+      width: 100%;
+    }
+
+    .modal {
+      position: fixed;
+      z-index: 1000;
+      inset: 50% auto auto 50%;
+      width: min(620px, calc(100% - 30px));
+      max-height: calc(100dvh - 30px);
+      overflow-y: auto;
+      padding: 38px;
+      border: 1px solid var(--border);
+      background: var(--black-soft);
+      box-shadow: var(--shadow);
+      visibility: hidden;
+      opacity: 0;
+      transform: translate(-50%, -46%) scale(.97);
+      transition: .3s ease;
+    }
+
+    .modal.open {
+      visibility: visible;
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+
+    .modal h2 {
+      margin-bottom: 10px;
+      font-size: 53px;
+    }
+
+    .modal-intro {
+      margin-bottom: 26px;
+      color: var(--cream-muted);
+      font-size: 13px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+    }
+
+    .field-full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      color: var(--gold-light);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .field input,
+    .field textarea,
+    .field select {
+      width: 100%;
+      min-height: 50px;
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      border-radius: 0;
+      outline: 0;
+      background: #0d0a08;
+      color: var(--cream);
+      color-scheme: dark;
+      transition: border-color .2s ease;
+    }
+
+    .field textarea {
+      min-height: 98px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field textarea:focus,
+    .field select:focus {
+      border-color: var(--gold);
+    }
+
+    .booking-submit {
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .lightbox {
+      position: fixed;
+      z-index: 1100;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 25px;
+      visibility: hidden;
+      background: rgba(0,0,0,.92);
+      opacity: 0;
+      transition: .3s ease;
+    }
+
+    .lightbox.open {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .lightbox img {
+      max-width: 1100px;
+      max-height: 86dvh;
+      object-fit: contain;
+    }
+
+    .lightbox .icon-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+
+    .whatsapp-float,
+    .back-top {
+      position: fixed;
+      z-index: 300;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+
+    .whatsapp-float {
+      bottom: 22px;
+      background: #1f8f54;
+      color: white;
+    }
+
+    .back-top {
+      bottom: 82px;
+      background: var(--black-soft);
+      visibility: hidden;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: .25s ease;
+    }
+
+    .back-top.visible {
+      visibility: visible;
+      opacity: 1;
+      transform: none;
+    }
+
+    .toast {
+      position: fixed;
+      z-index: 1400;
+      left: 50%;
+      bottom: 25px;
+      padding: 13px 20px;
+      border: 1px solid var(--border);
+      background: var(--cream);
+      color: var(--black);
+      font-size: 12px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 15px);
+      transition: .25s ease;
+    }
+
+    .toast.visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .75s ease, transform .75s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .nav,
+      .header .btn-small {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: grid;
+      }
+
+      .mobile-nav {
+        position: fixed;
+        z-index: 700;
+        inset: var(--header-height) 0 auto;
+        display: grid;
+        gap: 0;
+        padding: 15px 20px 25px;
+        border-bottom: 1px solid var(--border);
+        background: rgba(11,9,7,.97);
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-10px);
+        backdrop-filter: blur(18px);
+        transition: .25s ease;
+      }
+
+      .mobile-nav.open {
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+      }
+
+      .mobile-nav a {
+        padding: 15px 4px;
+        border-bottom: 1px solid var(--border);
+        font-family: var(--serif);
+        font-size: 25px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-card {
+        min-height: 500px;
+        order: 2;
+      }
+
+      .about-card img {
+        min-height: 500px;
+      }
+
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 430px 240px 240px;
+      }
+
+      .gallery-item:first-child {
+        grid-column: 1 / 3;
+        grid-row: auto;
+      }
+
+      .gallery-item:nth-child(4) {
+        grid-column: auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      :root {
+        --header-height: 72px;
+      }
+
+      .container {
+        width: min(100% - 28px, 1180px);
+      }
+
+      .section {
+        padding: 82px 0;
+      }
+
+      .header {
+        height: 72px;
+      }
+
+      .logo {
+        font-size: 26px;
+      }
+
+      .header-actions {
+        gap: 7px;
+      }
+
+      .icon-btn {
+        width: 42px;
+        height: 42px;
+      }
+
+      .hero {
+        min-height: 850px;
+        padding: 145px 0 78px;
+      }
+
+      .hero-media {
+        background-position: 59% center;
+      }
+
+      .hero h1 {
+        font-size: clamp(68px, 25vw, 108px);
+      }
+
+      .hero h1 em {
+        margin-top: 10px;
+        font-size: .29em;
+        line-height: 1.15;
+      }
+
+      .hero-actions {
+        display: grid;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .hero-aside {
+        display: none;
+      }
+
+      h2 {
+        font-size: 49px;
+      }
+
+      .facts {
+        grid-template-columns: 1fr;
+      }
+
+      .fact {
+        min-height: auto;
+      }
+
+      .about-card,
+      .about-card img {
+        min-height: 420px;
+      }
+
+      .menu-toolbar {
+        top: 71px;
+      }
+
+      .menu-card {
+        grid-template-columns: 1fr;
+        padding: 22px;
+      }
+
+      .menu-card-side {
+        min-width: 0;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 320px);
+      }
+
+      .gallery-item:first-child,
+      .gallery-item:nth-child(4) {
+        grid-column: auto;
+      }
+
+      .visit-card {
+        padding: 31px 24px;
+      }
+
+      .visit-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .footer-grid > div:first-child {
+        grid-column: auto;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .field-full {
+        grid-column: auto;
+      }
+
+      .modal {
+        padding: 32px 20px 24px;
+      }
+
+      .modal h2 {
+        font-size: 43px;
+      }
+
+      .whatsapp-float,
+      .back-top {
+        right: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <span class="preloader-logo">NOOR</span>
+      <div class="preloader-line"></div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="NOOR, на главную">NOOR<span>.</span></a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О ресторане</a>
+        <a href="#menu">Меню</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-small" type="button" data-booking>Забронировать</button>
+
+        <button class="icon-btn cart-trigger" type="button" data-cart-open aria-label="Открыть корзину">
+          <span aria-hidden="true">◫</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-btn mobile-toggle" id="mobileToggle" type="button" aria-label="Открыть меню">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация">
+      <a href="#about">О ресторане</a>
+      <a href="#menu">Меню</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#" data-booking>Забронировать стол</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Ресторан • Кофейня • Доставка</div>
+          <h1>
+            NOOR
+            <em>Место, где наслаждаются моментами</em>
+          </h1>
+          <p class="hero-copy">
+            Любимое место семьи на каждый день и особенный повод. Разные кухни мира, уютная атмосфера и завтраки, ради которых хочется просыпаться раньше.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#menu">Посмотреть меню</a>
+            <button class="btn btn-outline" type="button" data-booking>Забронировать стол</button>
+            <button class="btn btn-outline" type="button" data-cart-open>Оформить заказ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-aside">Талгар • Лермонтова, 60</div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-card reveal">
+          <img
+            src="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/f44df0a541a44c69b4e015d7fb6f2fc2.jpeg"
+            alt="Блюдо из меню ресторана NOOR"
+            loading="lazy"
+          >
+          <div class="about-stamp">С теплом<br>для вас</div>
+        </div>
+
+        <div class="about-copy reveal">
+          <div class="eyebrow">О ресторане</div>
+          <h2>Вкусы разных народов за одним столом</h2>
+          <p>
+            Итальянская паста, ароматная пицца, праздничный плов, стейки, паназиатские блюда и завтраки. NOOR объединяет знакомые вкусы, современную подачу и гостеприимство.
+          </p>
+          <p>
+            Это пространство для семейного завтрака, встречи с друзьями, спокойного кофе и особенного события.
+          </p>
+
+          <div class="facts">
+            <div class="fact">
+              <strong>09:00</strong>
+              <span>Начинаем день</span>
+            </div>
+            <div class="fact">
+              <strong>до 12:00</strong>
+              <span>Подаём завтраки</span>
+            </div>
+            <div class="fact">
+              <strong>Каждый день</strong>
+              <span>Ждём в NOOR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="eyebrow reveal">Меню NOOR</div>
+        <h2 class="reveal">Выберите то, что хочется сегодня</h2>
+        <p class="section-intro reveal">
+          Меню и цены перенесены из официального QR-меню NOOR. Нажмите «Добавить», чтобы собрать заказ и отправить его ресторану через WhatsApp.
+        </p>
+
+        <div class="menu-toolbar" id="menuFilters" aria-label="Фильтры меню"></div>
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <p class="menu-footer">
+          Наличие блюд и итоговую стоимость подтверждает ресторан. Завтраки подаются ежедневно с 09:00 до 12:00.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="eyebrow reveal">Атмосфера и вкус</div>
+        <h2 class="reveal">Моменты NOOR</h2>
+        <p class="section-intro reveal">
+          Реальные материалы NOOR из официального QR-меню. Галерею можно расширить оригинальными фотографиями интерьера и мероприятий из медиатеки ресторана.
+        </p>
+
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" type="button" data-lightbox="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuOrgAttrsBackgrounds/9d8ab2839cb54cbb8e9e7fb540119508.png">
+            <img src="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuOrgAttrsBackgrounds/9d8ab2839cb54cbb8e9e7fb540119508.png" alt="Атмосфера NOOR" loading="lazy">
+            <span class="gallery-label">Атмосфера NOOR</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-lightbox="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/f44df0a541a44c69b4e015d7fb6f2fc2.jpeg">
+            <img src="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/f44df0a541a44c69b4e015d7fb6f2fc2.jpeg" alt="Блюдо NOOR" loading="lazy">
+            <span class="gallery-label">Авторская подача</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-lightbox="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/2af1513f84a84afbaad1296d27fbb9e7.jpeg">
+            <img src="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/2af1513f84a84afbaad1296d27fbb9e7.jpeg" alt="Завтрак NOOR" loading="lazy">
+            <span class="gallery-label">Красивое утро</span>
+          </button>
+
+          <button class="gallery-item reveal" type="button" data-lightbox="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/bdee1744d4d54622a87b138869c89531.png">
+            <img src="https://kamigroup.fra1.cdn.digitaloceanspaces.com/kami/prod/menuItems/bdee1744d4d54622a87b138869c89531.png" alt="Подача блюда NOOR" loading="lazy">
+            <span class="gallery-label">Вкус в деталях</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="contacts">
+      <div class="container">
+        <div class="visit-card reveal">
+          <div class="eyebrow">Встретимся в NOOR</div>
+          <h2>Ваш стол ждёт</h2>
+
+          <div class="visit-list">
+            <div class="visit-row">
+              <span>Адрес</span>
+              <strong>г. Талгар, ул. Лермонтова, 60</strong>
+            </div>
+            <div class="visit-row">
+              <span>Режим работы</span>
+              <strong>Ежедневно, 09:00–23:00</strong>
+            </div>
+            <div class="visit-row">
+              <span>Телефон</span>
+              <strong><a href="tel:+77007208818">+7 700 720 88 18</a></strong>
+            </div>
+            <div class="visit-row">
+              <span>Завтраки</span>
+              <strong>Ежедневно, 09:00–12:00</strong>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn" type="button" data-booking>Забронировать</button>
+            <a class="btn btn-outline" href="https://2gis.kz/almaty/geo/70030077100858636/77.227709,43.310698" target="_blank" rel="noopener">Открыть в 2GIS</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-logo">NOOR</span>
+          <p>Место, где наслаждаются моментами.</p>
+        </div>
+
+        <div>
+          <h3>Навигация</h3>
+          <div class="footer-links">
+            <a href="#about">О ресторане</a>
+            <a href="#menu">Меню</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Связаться</h3>
+          <div class="footer-links">
+            <a href="tel:+77007208818">+7 700 720 88 18</a>
+            <a href="https://wa.me/77007208818" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://www.instagram.com/noor_talgar/" target="_blank" rel="noopener">@noor_talgar</a>
+            <a href="https://noor.kamiqr.com/menu/basic" target="_blank" rel="noopener">Официальное QR-меню</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> NOOR Talgar</span>
+        <span>Цены и наличие блюд уточняйте у ресторана</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Ваш заказ</h3>
+      <button class="icon-btn" type="button" data-cart-close aria-label="Закрыть корзину">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="drawer-footer">
+      <div class="cart-total">
+        <span>Итого</span>
+        <strong id="cartTotal">0 ₸</strong>
+      </div>
+      <button class="btn" id="checkoutButton" type="button">Оформить через WhatsApp</button>
+    </div>
+  </aside>
+
+  <section class="modal" id="bookingModal" aria-label="Бронирование столика" aria-hidden="true">
+    <button class="icon-btn modal-close" type="button" data-modal-close aria-label="Закрыть">×</button>
+
+    <div class="eyebrow">Бронирование</div>
+    <h2>Забронировать стол</h2>
+    <p class="modal-intro">После заполнения заявка откроется в WhatsApp. Бронирование считается подтверждённым после ответа ресторана.</p>
+
+    <form id="bookingForm">
+      <div class="form-grid">
+        <div class="field">
+          <label for="guestName">Имя</label>
+          <input id="guestName" name="guestName" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="guestPhone">Номер телефона</label>
+          <input id="guestPhone" name="guestPhone" type="tel" autocomplete="tel" placeholder="+7" required>
+        </div>
+
+        <div class="field">
+          <label for="bookingDate">Дата</label>
+          <input id="bookingDate" name="bookingDate" type="date" required>
+        </div>
+
+        <div class="field">
+          <label for="bookingTime">Время</label>
+          <input id="bookingTime" name="bookingTime" type="time" min="09:00" max="22:30" required>
+        </div>
+
+        <div class="field field-full">
+          <label for="guestCount">Количество гостей</label>
+          <select id="guestCount" name="guestCount" required>
+            <option value="1">1 гость</option>
+            <option value="2" selected>2 гостя</option>
+            <option value="3">3 гостя</option>
+            <option value="4">4 гостя</option>
+            <option value="5">5 гостей</option>
+            <option value="6">6 гостей</option>
+            <option value="7">7 гостей</option>
+            <option value="8">8 гостей</option>
+            <option value="9">9 гостей</option>
+            <option value="10">10 гостей</option>
+            <option value="Более 10">Более 10 гостей</option>
+          </select>
+        </div>
+
+        <div class="field field-full">
+          <label for="bookingNote">Дополнительные пожелания</label>
+          <textarea id="bookingNote" name="bookingNote" placeholder="Детский стул, особый повод или предпочтение по столу"></textarea>
+        </div>
+      </div>
+
+      <button class="btn booking-submit" type="submit">Отправить заявку в WhatsApp</button>
+    </form>
+  </section>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="icon-btn" id="lightboxClose" type="button" aria-label="Закрыть изображение">×</button>
+    <img id="lightboxImage" src="" alt="Фотография NOOR">
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/77007208818" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">W</a>
+  <button class="back-top" id="backTop" type="button" aria-label="Вернуться наверх">↑</button>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    const WHATSAPP_NUMBER = "77007208818";
+
+    const menu = [
+      ["Яичница-глазунья с пикантными колбасками", 2200, "Завтраки", ""],
+      ["Омлет с копчёным куриным рулетом", 2200, "Завтраки", ""],
+      ["Шакшука с лепёшкой пита", 2500, "Завтраки", ""],
+      ["Творожная тарелка", 2400, "Завтраки", ""],
+      ["Норвежский завтрак", 3500, "Завтраки", ""],
+      ["Кабачковые вафли с яйцом Бенедикт и сёмгой", 3500, "Завтраки", ""],
+      ["Кабачковые вафли с яйцом Бенедикт и индейкой", 2500, "Завтраки", ""],
+      ["Грин-боул с филе цыплёнка", 3500, "Завтраки", ""],
+      ["Нежный скрэмбл с брокколи и авокадо", 3390, "Завтраки", ""],
+      ["Тост с крем-чизом, авокадо и индейкой", 3500, "Завтраки", ""],
+      ["Английский завтрак", 3600, "Завтраки", "Глазунья из двух яиц, сосиски на гриле, картофельные дольки, фасоль в томатном соусе, тосты и микс зелени."],
+      ["Драники из кабачков с глазуньей и казы", 3500, "Завтраки", ""],
+
+      ["Бельгийские вафли", 2900, "Сладкие завтраки", "С бельгийским шоколадом, малиновым соусом, мороженым и ягодами."],
+      ["Сырники с бельгийским шоколадом", 2900, "Сладкие завтраки", ""],
+      ["Воздушные сырники", 2600, "Сладкие завтраки", ""],
+      ["Майсөк с корицей и семенами льна", 1200, "Сладкие завтраки", ""],
+      ["Овсяная каша с гранолой", 1200, "Сладкие завтраки", ""],
+      ["Рисовая каша с ягодами", 1200, "Сладкие завтраки", ""],
+      ["Мини-панкейки", 1800, "Сладкие завтраки", ""],
+
+      ["Том-ям с морепродуктами", 4850, "Супы", ""],
+      ["Мясной суп по-казахски", 3500, "Супы", ""],
+      ["Шорпа из баранины", 2900, "Супы", ""],
+      ["Тыквенный суп с креветками и страчателлой", 3400, "Супы", ""],
+      ["Домашние пельмени с телятиной", 2900, "Супы", ""],
+      ["Куриный бульон с лапшой", 1900, "Супы", ""],
+      ["Чечевичный крем-суп эзогелин", 1900, "Супы", ""],
+      ["Мампар", 1900, "Супы", ""],
+      ["Грибной крем-суп", 2300, "Супы", ""],
+
+      ["Чесночные гарлики", 850, "Хлеб", ""],
+      ["Хлебная корзина", 1090, "Хлеб", ""],
+      ["Тосты", 200, "Хлеб", ""],
+
+      ["Плов праздничный", 2990, "Основные блюда", "Подаётся с 13:00 до 15:00."],
+      ["Фрикасе из курицы с грибами", 3000, "Основные блюда", ""],
+      ["Курица терияки с рисом", 3700, "Основные блюда", ""],
+      ["Куриный стейк", 3900, "Основные блюда", "Нежная курица, шпинатно-сливочный соус, картофельные дольки и микс салата."],
+      ["Шницель из цыплёнка с овощами", 3690, "Основные блюда", ""],
+      ["Филе судака с соусом свит-чили", 4000, "Основные блюда", ""],
+      ["Котлеты из индейки", 3500, "Основные блюда", ""],
+      ["Томлёные говяжьи рёбра", 5900, "Основные блюда", ""],
+      ["Томлёные говяжьи щёчки с орзо", 4200, "Основные блюда", ""],
+      ["Дорада с овощами гриль", 5900, "Основные блюда", ""],
+      ["Вареники с картофелем", 1800, "Основные блюда", ""],
+      ["Мясо по-строгановски с грибами и пюре", 4200, "Основные блюда", "Нежные кусочки вырезки в сливочном соусе с грибами."],
+      ["Манты с рубленой говядиной и тыквой", 4000, "Основные блюда", ""],
+      ["Манты с рубленой кониной", 4200, "Основные блюда", ""],
+
+      ["Жареный рамен с креветками", 3500, "Паназиатская кухня", ""],
+      ["Удон жареный с креветками", 3500, "Паназиатская кухня", ""],
+      ["Сырный рамен с курицей и эноки", 2900, "Паназиатская кухня", ""],
+      ["Удон жареный с говядиной", 2900, "Паназиатская кухня", ""],
+      ["Жареный рамен с курицей и овощами", 2800, "Паназиатская кухня", ""],
+      ["Удон жареный с курицей", 2700, "Паназиатская кухня", ""],
+
+      ["Греческий салат", 2500, "Салаты", ""],
+      ["Салат с запечённой свёклой и страчателлой", 2900, "Салаты", ""],
+      ["Тёплый салат с жареной брынзой", 3200, "Салаты", ""],
+      ["Салат с креветками, авокадо и моцареллой", 3900, "Салаты", ""],
+      ["Тёплый салат с говядиной в имбирном соусе", 3800, "Салаты", ""],
+      ["Цезарь с креветками", 3600, "Салаты", "С фирменным соусом."],
+      ["Цезарь с курицей", 3000, "Салаты", "С фирменным соусом."],
+      ["Зелёный салат NOOR", 3600, "Салаты", "С пармезаном и фирменной заправкой."],
+      ["Хрустящие баклажаны", 3300, "Салаты", "С соусом свит-чили, миксом зелени и помидорами."],
+
+      ["Стейк тибон с соусом BBQ", 7290, "Стейки", ""],
+      ["Стейк рибай с перечным соусом", 7900, "Стейки", ""],
+      ["Стейк из сёмги в сливочном соусе", 7000, "Стейки", ""],
+      ["Медальоны из телятины с грибным соусом", 7990, "Стейки", ""],
+
+      ["Фетучини с сёмгой и брокколи", 3800, "Паста", ""],
+      ["Фетучини с креветками", 3800, "Паста", ""],
+      ["Альфредо с курицей и грибами", 3400, "Паста", ""],
+      ["Спагетти Альфредо с куриным стейком", 3200, "Паста", ""],
+      ["Спагетти болоньезе", 3200, "Паста", ""],
+      ["Равиоли в сливочно-грибном соусе", 3800, "Паста", ""],
+
+      ["Чизбургер с говядиной", 3890, "Бургеры и сэндвичи", "Говяжья котлета, чеддер, маринованные огурцы, томаты, луковые кольца и фирменный соус. Подаётся с фри и халапеньо."],
+      ["Чизбургер с курицей", 3400, "Бургеры и сэндвичи", "Куриная котлета, чеддер, огурцы, салат и фирменный соус. Подаётся с картофелем фри."],
+      ["Клаб-сэндвич с куриным филе", 3000, "Бургеры и сэндвичи", "Подаётся с картофелем фри."],
+      ["NOOR бургер", 4200, "Бургеры и сэндвичи", "На выбор: куриный или говяжий."],
+
+      ["Четыре сыра", 4200, "Пицца", "Моцарелла, чеддер, пармезан и дорблю на сливочном соусе."],
+      ["Пицца с лососем и соусом терияки", 4000, "Пицца", ""],
+      ["Формаджио", 4000, "Пицца", "Со свежей рукколой, вялеными томатами и страчателлой."],
+      ["Пепперони", 3500, "Пицца", ""],
+      ["Курица песто", 3500, "Пицца", ""],
+      ["Диабло", 3500, "Пицца", "Острая пицца с пепперони, шампиньонами, халапеньо и соусом барбекю."],
+      ["Грибная пицца", 3500, "Пицца", ""],
+      ["Маргарита", 3300, "Пицца", ""],
+      ["Пицца болоньезе", 4200, "Пицца", ""],
+
+      ["Самса с мясом, 5 шт.", 2500, "Закуски", ""],
+      ["Чебуреки с мясом, 5 шт.", 2500, "Закуски", ""],
+      ["Чебуреки с сыром и кинзой, 5 шт.", 2500, "Закуски", ""],
+      ["Хычины с картофелем и сыром", 2500, "Закуски", ""],
+      ["Хычины с брынзой и зеленью", 2300, "Закуски", ""],
+      ["Хачапури по-аджарски", 2700, "Закуски", ""],
+
+      ["Брокколи на гриле с пармезаном", 1500, "Гарниры", ""],
+      ["Овощи на гриле", 1500, "Гарниры", ""],
+      ["Картофель по-деревенски", 1200, "Гарниры", ""],
+      ["Картофельное пюре", 1000, "Гарниры", ""],
+      ["Картофель фри", 1000, "Гарниры", ""],
+      ["Рис на пару", 700, "Гарниры", ""],
+
+      ["Рыбный микс", 29900, "На компанию", "Сёмга, судак, дорадо и креветки."],
+      ["Мясной микс", 29900, "На компанию", "Рибай, тибон, медальоны, куриное филе и говяжьи рёбрышки."],
+      ["Манты на компанию", 22000, "На компанию", ""],
+
+      ["Пельмени", 2900, "Детское меню", ""],
+      ["Вареники с картофелем", 1800, "Детское меню", ""],
+      ["Куриные наггетсы", 1500, "Детское меню", ""],
+      ["Картофель фри", 1000, "Детское меню", ""],
+
+      ["Халапеньо", 400, "Соусы", ""],
+      ["Сливочное масло", 400, "Соусы", ""],
+      ["Сметана", 300, "Соусы", ""],
+      ["Дзадзики", 300, "Соусы", ""],
+      ["Кетчуп", 300, "Соусы", ""],
+      ["Майонез", 300, "Соусы", ""],
+      ["Перечный соус", 300, "Соусы", ""],
+      ["Сливочно-грибной соус", 300, "Соусы", ""],
+      ["Сырный соус", 300, "Соусы", ""],
+
+      ["Тирамису", 1790, "Десерты", ""],
+      ["Испанский чизкейк", 1760, "Десерты", "На выбор: с вишнёвым соусом или шоколадным кремом и хрустящими слайсами."],
+      ["Наполеон малина-фисташка", 1690, "Десерты", ""],
+      ["Вупи пай", 1590, "Десерты", ""],
+      ["Чизкейк тары", 1370, "Десерты", ""]
+    ].map((item, index) => ({
+      id: index + 1,
+      name: item[0],
+      price: item[1],
+      category: item[2],
+      description: item[3]
+    }));
+
+    let activeCategory = "Все";
+    let cart = JSON.parse(localStorage.getItem("noor-cart") || "{}");
+
+    const formatPrice = value =>
+      new Intl.NumberFormat("ru-RU").format(value) + " ₸";
+
+    const categories = ["Все", ...new Set(menu.map(item => item.category))];
+
+    const menuGrid = document.getElementById("menuGrid");
+    const menuFilters = document.getElementById("menuFilters");
+    const cartDrawer = document.getElementById("cartDrawer");
+    const cartItems = document.getElementById("cartItems");
+    const cartCount = document.getElementById("cartCount");
+    const cartTotal = document.getElementById("cartTotal");
+    const overlay = document.getElementById("overlay");
+    const bookingModal = document.getElementById("bookingModal");
+    const toast = document.getElementById("toast");
+
+    function renderFilters() {
+      menuFilters.innerHTML = categories.map(category => `
+        <button
+          class="filter-btn ${category === activeCategory ? "active" : ""}"
+          type="button"
+          data-category="${escapeHTML(category)}"
+        >${escapeHTML(category)}</button>
+      `).join("");
+    }
+
+    function renderMenu() {
+      const visibleItems = activeCategory === "Все"
+        ? menu
+        : menu.filter(item => item.category === activeCategory);
+
+      menuGrid.innerHTML = visibleItems.map(item => `
+        <article class="menu-card">
+          <div>
+            <span class="menu-category">${escapeHTML(item.category)}</span>
+            <h3>${escapeHTML(item.name)}</h3>
+            ${item.description ? `<p class="menu-description">${escapeHTML(item.description)}</p>` : ""}
+          </div>
+          <div class="menu-card-side">
+            <span class="menu-price">${formatPrice(item.price)}</span>
+            <button class="btn btn-small" type="button" data-add="${item.id}">Добавить</button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function addToCart(id) {
+      cart[id] = (cart[id] || 0) + 1;
+      persistCart();
+      renderCart();
+      showToast("Блюдо добавлено в заказ");
+    }
+
+    function changeQuantity(id, amount) {
+      cart[id] = (cart[id] || 0) + amount;
+
+      if (cart[id] <= 0) {
+        delete cart[id];
+      }
+
+      persistCart();
+      renderCart();
+    }
+
+    function removeFromCart(id) {
+      delete cart[id];
+      persistCart();
+      renderCart();
+    }
+
+    function persistCart() {
+      localStorage.setItem("noor-cart", JSON.stringify(cart));
+    }
+
+    function getCartEntries() {
+      return Object.entries(cart)
+        .map(([id, quantity]) => ({
+          item: menu.find(product => product.id === Number(id)),
+          quantity
+        }))
+        .filter(entry => entry.item);
+    }
+
+    function renderCart() {
+      const entries = getCartEntries();
+      const totalQuantity = entries.reduce((sum, entry) => sum + entry.quantity, 0);
+      const totalPrice = entries.reduce((sum, entry) => sum + entry.item.price * entry.quantity, 0);
+
+      cartCount.textContent = totalQuantity;
+      cartTotal.textContent = formatPrice(totalPrice);
+
+      if (!entries.length) {
+        cartItems.innerHTML = `
+          <div class="empty-cart">
+            <div>
+              <strong>Корзина пока пуста</strong>
+              <span>Добавьте блюда из меню</span>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      cartItems.innerHTML = entries.map(({ item, quantity }) => `
+        <div class="cart-item">
+          <div>
+            <h4>${escapeHTML(item.name)}</h4>
+            <span class="cart-item-price">${formatPrice(item.price * quantity)}</span>
+            <div class="quantity">
+              <button type="button" data-quantity="${item.id}" data-change="-1" aria-label="Уменьшить">−</button>
+              <span>${quantity}</span>
+              <button type="button" data-quantity="${item.id}" data-change="1" aria-label="Увеличить">+</button>
+            </div>
+          </div>
+          <button class="remove-item" type="button" data-remove="${item.id}" aria-label="Удалить">×</button>
+        </div>
+      `).join("");
+    }
+
+    function checkout() {
+      const entries = getCartEntries();
+
+      if (!entries.length) {
+        showToast("Добавьте хотя бы одно блюдо");
+        return;
+      }
+
+      const total = entries.reduce((sum, entry) => sum + entry.item.price * entry.quantity, 0);
+      const orderLines = entries.map(({ item, quantity }) =>
+        `• ${item.name} — ${quantity} шт. × ${formatPrice(item.price)}`
+      );
+
+      const message = [
+        "Здравствуйте! Хочу оформить заказ в ресторане NOOR.",
+        "",
+        "Мой заказ:",
+        "",
+        ...orderLines,
+        "",
+        `Общая сумма: ${formatPrice(total)}.`,
+        "",
+        "Подскажите, пожалуйста, детали заказа и подтвердите наличие блюд."
+      ].join("\n");
+
+      openWhatsApp(message);
+    }
+
+    function submitBooking(event) {
+      event.preventDefault();
+
+      const form = new FormData(event.currentTarget);
+      const rawDate = form.get("bookingDate");
+      const formattedDate = rawDate
+        ? new Date(rawDate + "T00:00:00").toLocaleDateString("ru-RU")
+        : "";
+
+      const message = [
+        "Здравствуйте! Хочу забронировать столик в ресторане NOOR.",
+        "",
+        `Имя: ${form.get("guestName")}`,
+        `Телефон: ${form.get("guestPhone")}`,
+        `Дата: ${formattedDate}`,
+        `Время: ${form.get("bookingTime")}`,
+        `Количество гостей: ${form.get("guestCount")}`,
+        `Пожелания: ${form.get("bookingNote") || "Нет"}`,
+        "",
+        "Подтвердите, пожалуйста, бронирование."
+      ].join("\n");
+
+      openWhatsApp(message);
+    }
+
+    function openWhatsApp(message) {
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    function openCart() {
+      closeModal();
+      cartDrawer.classList.add("open");
+      cartDrawer.setAttribute("aria-hidden", "false");
+      overlay.classList.add("open");
+      document.body.classList.add("locked");
+    }
+
+    function closeCart() {
+      cartDrawer.classList.remove("open");
+      cartDrawer.setAttribute("aria-hidden", "true");
+      closeOverlayIfClear();
+    }
+
+    function openBooking() {
+      closeCart();
+      bookingModal.classList.add("open");
+      bookingModal.setAttribute("aria-hidden", "false");
+      overlay.classList.add("open");
+      document.body.classList.add("locked");
+    }
+
+    function closeModal() {
+      bookingModal.classList.remove("open");
+      bookingModal.setAttribute("aria-hidden", "true");
+      closeOverlayIfClear();
+    }
+
+    function closeOverlayIfClear() {
+      if (!cartDrawer.classList.contains("open") && !bookingModal.classList.contains("open")) {
+        overlay.classList.remove("open");
+        document.body.classList.remove("locked");
+      }
+    }
+
+    function closeEverything() {
+      cartDrawer.classList.remove("open");
+      bookingModal.classList.remove("open");
+      overlay.classList.remove("open");
+      document.body.classList.remove("locked");
+    }
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("visible");
+      clearTimeout(showToast.timeout);
+      showToast.timeout = setTimeout(() => toast.classList.remove("visible"), 1800);
+    }
+
+    function escapeHTML(value) {
+      return String(value).replace(/[&<>"']/g, character => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      }[character]));
+    }
+
+    menuFilters.addEventListener("click", event => {
+      const button = event.target.closest("[data-category]");
+      if (!button) return;
+
+      activeCategory = button.dataset.category;
+      renderFilters();
+      renderMenu();
+    });
+
+    menuGrid.addEventListener("click", event => {
+      const button = event.target.closest("[data-add]");
+      if (button) addToCart(Number(button.dataset.add));
+    });
+
+    cartItems.addEventListener("click", event => {
+      const quantityButton = event.target.closest("[data-quantity]");
+      const removeButton = event.target.closest("[data-remove]");
+
+      if (quantityButton) {
+        changeQuantity(
+          Number(quantityButton.dataset.quantity),
+          Number(quantityButton.dataset.change)
+        );
+      }
+
+      if (removeButton) {
+        removeFromCart(Number(removeButton.dataset.remove));
+      }
+    });
+
+    document.querySelectorAll("[data-cart-open]").forEach(button => {
+      button.addEventListener("click", openCart);
+    });
+
+    document.querySelectorAll("[data-cart-close]").forEach(button => {
+      button.addEventListener("click", closeCart);
+    });
+
+    document.querySelectorAll("[data-booking]").forEach(button => {
+      button.addEventListener("click", event => {
+        event.preventDefault();
+        openBooking();
+        document.getElementById("mobileNav").classList.remove("open");
+      });
+    });
+
+    document.querySelectorAll("[data-modal-close]").forEach(button => {
+      button.addEventListener("click", closeModal);
+    });
+
+    document.getElementById("checkoutButton").addEventListener("click", checkout);
+    document.getElementById("bookingForm").addEventListener("submit", submitBooking);
+    overlay.addEventListener("click", closeEverything);
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        closeEverything();
+        closeLightbox();
+      }
+    });
+
+    const mobileToggle = document.getElementById("mobileToggle");
+    const mobileNav = document.getElementById("mobileNav");
+
+    mobileToggle.addEventListener("click", () => {
+      mobileNav.classList.toggle("open");
+    });
+
+    mobileNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => mobileNav.classList.remove("open"));
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+
+    document.querySelectorAll("[data-lightbox]").forEach(button => {
+      button.addEventListener("click", () => {
+        lightboxImage.src = button.dataset.lightbox;
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.classList.add("locked");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("locked");
+    }
+
+    document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .12 });
+
+    document.querySelectorAll(".reveal").forEach(element => revealObserver.observe(element));
+
+    const header = document.getElementById("header");
+    const backTop = document.getElementById("backTop");
+
+    window.addEventListener("scroll", () => {
+      header.classList.toggle("scrolled", window.scrollY > 30);
+      backTop.classList.toggle("visible", window.scrollY > 700);
+    }, { passive: true });
+
+    backTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    document.getElementById("bookingDate").min = new Date().toISOString().split("T")[0];
+    document.getElementById("bookingDate").value = tomorrow.toISOString().split("T")[0];
+
+    window.addEventListener("load", () => {
+      setTimeout(() => document.getElementById("preloader").classList.add("hidden"), 550);
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    renderFilters();
+    renderMenu();
+    renderCart();
+  </script>
+
+  <!--
+    ИНСТРУКЦИЯ ПО ЗАПУСКУ
+
+    1. Сохраните этот файл под именем index.html.
+    2. Откройте index.html двойным кликом в современном браузере.
+    3. Для локального сервера:
+       - Вариант A: npx serve .
+       - Вариант B: python -m http.server 8080
+       - Затем откройте http://localhost:8080
+
+    ПУБЛИКАЦИЯ
+
+    Netlify:
+    1. Откройте https://app.netlify.com/drop
+    2. Перетащите папку с index.html.
+    3. Подключите собственный домен в Domain management.
+
+    Vercel:
+    1. Создайте папку проекта с index.html.
+    2. Выполните: npx vercel
+    3. Следуйте инструкциям в терминале.
+
+    GitHub Pages:
+    1. Создайте репозиторий.
+    2. Загрузите index.html.
+    3. Откройте Settings → Pages.
+    4. Выберите Deploy from a branch → main → root.
+
+    ПРОВЕРЕННЫЕ ПУБЛИЧНЫЕ ДАННЫЕ
+
+    Instagram:
+    https://www.instagram.com/noor_talgar/
+
+    Официальное QR-меню:
+    https://noor.kamiqr.com/menu/basic
+
+    2GIS:
+    https://2gis.kz/almaty/geo/70030077100858636/77.227709,43.310698
+
+    Адрес:
+    г. Талгар, ул. Лермонтова, 60
+
+    Телефон и WhatsApp:
+    +7 700 720 88 18
+
+    Instagram указывает режим работы 09:00–23:00.
+    QR-меню указывает 09:00–24:00.
+    На сайте использован режим из актуального профиля Instagram: 09:00–23:00.
+    Перед публикацией желательно подтвердить время закрытия у ресторана.
+
+    Завтраки:
+    09:00–12:00
+
+    ЧТО НУЖНО ДОБАВИТЬ ПЕРЕД ФИНАЛЬНОЙ ПУБЛИКАЦИЕЙ
+
+    1. Оригинальный логотип NOOR в SVG или PNG высокого разрешения.
+    2. Оригинальные фотографии интерьера, команды и мероприятий.
+    3. Напитки: доступный текст QR-меню не содержал полного списка напитков.
+    4. Юридические реквизиты и политика конфиденциальности, если будет подключена аналитика.
+    5. Собственный домен и аналитика.
+    6. Подтверждённый режим работы: Instagram и QR-меню расходятся на один час.
+
+    ФУНКЦИОНАЛЬНАЯ ПРОВЕРКА
+
+    - Фильтрация меню работает без перезагрузки.
+    - Корзина сохраняется в localStorage.
+    - Количество блюд можно увеличивать и уменьшать.
+    - Общая сумма пересчитывается автоматически.
+    - WhatsApp-заказ содержит блюда, количество, цену и итог.
+    - Бронирование формирует отдельное сообщение для WhatsApp.
+    - Модальные окна закрываются по кнопке, клику по фону и Escape.
+    - Галерея открывается на весь экран.
+    - Учтено prefers-reduced-motion.
+    - Интерфейс адаптирован для мобильных устройств.
+  -->
+</body>
+</html>
